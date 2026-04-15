@@ -36,7 +36,19 @@ The final CSV file contains:
 |-----------|-------|--------|--------------|-----------|-----------|
 
 ---
+📸 Output Preview (CSV FILE IMAGE)
 
-## 📁 Project Files
-Python(Jupyter Notebook)
-Scraped Dataset(CSV format)
+<img width="1352" height="1002" alt="Screenshot 2026-04-15 193044" src="https://github.com/user-attachments/assets/d0dd54a8-2a51-4725-beff-4dd603d0553c" />
+
+🎯 What I Learned
+Web scraping using Python
+HTML parsing using BeautifulSoup
+Handling multiple data fields
+Working with structured datasets
+Exporting data into CSV format
+
+📌 Future Improvements
+Add pagination support for full website scraping
+Store data in database (MySQL / MongoDB)
+Build API from scraped dataset
+Perform data analysis & visualization
